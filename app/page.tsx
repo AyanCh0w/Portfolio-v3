@@ -129,7 +129,7 @@ export default function Home() {
             Youtube
           </motion.p>
         </Link>
-        <Link href="https://x.com/ayanch0w">
+        <Link href="https://x.com/ayan58271050731">
           <motion.p
             className="text-lg md:text-xl font-semibold hover:text-[#e167ff] cursor-pointer"
             whileTap={{ scale: 0.95 }}
